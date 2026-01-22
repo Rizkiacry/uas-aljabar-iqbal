@@ -1,52 +1,33 @@
-#let author_name = "KELOMPOK 6 AP"
-#let author_id = "202531091"
+#let author_name = "IQBAL RAIHAN RAFFIANZA"
+#let author_id = "202531111"
 #let author_class = "C"
-#let logo_path = "../../media/logo_saq.jpg"
+#let logo_path = "../../media/logo_itpln.png"
 
 #let report_number = "1"
-#let report_type = "PROJECT ALGORITMA PEMROGRAMAN I"
+#let report_type = "UJIAN AKHIR SEMESTER ALJABAR LINEAR"
 #let report_type2 = "LAPORAN PRAKTIKUM"
 #let title_block = [
-  SISTEM MANAJEMEN AKUN BANK\
-  INTERAKTIF DALAM C++
+  MATRIKS DAN PERKALIAN MATRIKS
+\
+\
+\
 ]
 
 #let today = datetime.today()
-#let date_of_release = [17 Desember 2025]
+#let date_of_release = [22 Januari 2026]
 #let year = today.year()
 
 
-#let advisor_name = "Meilia Nur Indah Susanti, ST., M.Kom"
+#let advisor_name = "Rizqia Cahyaningtyas, ST., M.Kom"
 #let advisor_id = "NIP. 123456"
 
-#let member_names = (
-  "Zain Akbar Rizkia",
-  "Nasya Healthy Thresia Sianturi",
-  "Ahmaddillah",
-  "Nafiratul Khasanah",
-  "Kristoforus Noventa",
-  "Muhammad Lutfi Ramadhan",
-)
 
-#let member_ids = (
-  "202531091",
-  "202531095",
-  "202531102",
-  "202531109",
-  "202531112",
-  "202531115",
-)
 
-#let reviewer_names = (
-  "Muhammad Khasyi Athallah",
-  "Rafi Indra Pramudhito Z.",
-  "Arif Rizki Kurniadi",
-  "Gangsar Anjasmoro",
-)
+
 
 
 #let campus_name = "INSTITUT TEKNOLOGI PLN – JAKARTA"
-#let lab_name = "Software Architecture & Quality Laboratory"
+#let lab_name = "UAS ALJABAR LINEAR"
 #let faculty_of_study = "FAKULTAS TELEMATIKA ENERGI"
 #let program_of_study = "TEKNIK INFORMATIKA"
 

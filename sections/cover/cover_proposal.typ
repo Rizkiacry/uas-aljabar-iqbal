@@ -18,23 +18,20 @@
     ]]
     \
     #text(1.2em, weight: "bold")[#upper[#title_block]]
-    #image("../../media/logo_saq.jpg", width: 3in)
+    #image("../../media/logo_itpln.png", width: 3in)
+    \
+    \
+    \
     #align(left)[
       #pad(left: 3cm)[
         #grid(
           columns: (auto, auto, auto, auto),
           row-gutter: .5em,
           column-gutter: 1em,
-          [ANGGOTA], [:], [#member_names.at(0)], [#member_ids.at(0)],
-          ..for i in range(1, member_names.len()) {
-            ([], [:], member_names.at(i), member_ids.at(i))
-          },
+          [PENULIS], [:], [#author_name], [],
+          [NIM], [:], [#author_id], [],
           [KELAS], [:], [#author_class], [],
           [DOSEN], [:], [#advisor_name], [],
-          [ASISTEN], [:], [#reviewer_names.at(0)], [],
-          ..for name in reviewer_names.slice(1) {
-            ([], [:], name, [])
-          }
         )
       ]
     ]

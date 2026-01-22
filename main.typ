@@ -13,7 +13,7 @@ paper: page_layout,
         #grid(
           columns: (1fr, 1fr),
           align(left)[#lab_name],
-    align(right)[Project-#report_number / #date_of_release],
+    align(right)[#date_of_release],
         )
       ],
   background: place(
@@ -170,78 +170,15 @@ paper: page_layout,
   rest
 }
 
-#include "sections/main/chap1-pendahuluan.typ"
 
 
-#include "sections/main/chap2-landasan-teori.typ"
-#include "sections/main/chap3-perancangan.typ"
-#include "sections/main/chap4-hasil-dan-pembahasan.typ"
-#include "sections/main/chap5-kesimpulan.typ"
+
+#include "sections/main/chap1-operasi-matriks.typ"
+#include "sections/main/chap2-desain-matriks.typ"
+#include "sections/main/chap3-implementasi-matriks.typ"
+#include "sections/main/chap4-penutup-matriks.typ"
 
 
-#set heading(numbering: none)
-#show heading.where(
-  level: 1
-): it => [
-  #pagebreak()
-  #set align(center)
-  #set text(heading_1_font_size, weight: heading_1_font_weight)
-  #pad(bottom: heading_1_bottom_padding)[
-    #upper([
-      #it.body
-    ])
-  ]
-]
-= Daftar Pustaka
 
-#bibliography(
-  "citations/bibtex.bib",
-  title: none,
-  full: false,
-  style: "citations/apa.csl",
-)
 
-#set par(
-  justify: true,
-  first-line-indent: 0pt
-)
-#set heading(numbering: "A.1.")
-#counter(heading).update(0)
-#show heading.where(
-  level: 1
-): it => [
-  #pagebreak()
-  #context counter(page).update(1)
-  #virtual_appendix_page.update(x => 1)
-  #set align(center)
-  #set text(heading_1_font_size, weight: "bold")
-  #pad(bottom: 18pt)[
-    #upper([
-      Lampiran #counter(heading).display("A")
-    ])
-  ]
-]
 
-#show: rest => {
-  for i in (2, 3, 4) {
-    rest = {
-      show heading.where(level: i): set heading(outlined: appendix_subheading_outline)
-      show heading.where(level: i): it => [
-        #virtual_appendix_page.update(x => context counter(page).get().at(0))
-        #set text(heading_n_font_size, weight: heading_n_font_weight)
-        #let level = counter(selector)
-        #pad(bottom: heading_n_bottom_padding)[
-          #grid(
-            columns: (par_first_line_indent, auto),
-            [ #level.display("A.1.") ],
-            [ #it.body ]
-          )
-        ]
-      ]
-      rest
-    }
-  }
-  rest
-}
-
-#include "sections/appendix/appendix.typ"
